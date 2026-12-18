@@ -1,0 +1,26 @@
+@import "../../shared/layout.css";
+@font-face {
+  font-family: Interface;
+  src: url("@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2")
+    format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  font:
+    15px/1.5 Interface,
+    system-ui,
+    sans-serif;
+  --bg: #121519;
+  --accent: #ffa55c;
+  --on: #151519;
+  --ink: #f4f4f7;
+  --card: #1e2026;
+  --line: color-mix(in srgb, var(--ink) 13%, var(--card));
+  --mute: color-mix(in srgb, var(--ink) 68%, var(--card));
+  --tint: color-mix(in srgb, var(--accent) 9%, var(--card));
+  color: var(--ink);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}

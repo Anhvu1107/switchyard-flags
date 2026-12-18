@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "switchyard-flags",
+    "name": "Switchyard",
+    "key": "flags",
+    "description": "A feature flag console with deterministic rollouts, cohort previews and an evaluation API.",
+    "source": "https://github.com/Anhvu1107/switchyard-flags"
+  }
+]
