@@ -20,7 +20,8 @@ const vi = params.has("lang")
     navigator.language.startsWith("vi");
 const t = (en: string, vn: string) => (vi ? vn : en);
 document.documentElement.lang = t("en", "vi");
-const guide = "https://github.com/Anhvu1107/switchyard-flags#run-locally";
+const source = "https://github.com/Anhvu1107/switchyard-flags";
+const guide = source + "#run-locally";
 const publicPage = import.meta.env.MODE === "overview";
 const enter = publicPage ? guide : "./app.html";
 const flip = () => {
@@ -58,7 +59,7 @@ function Header() {
           >
             {t("VI", "EN")}
           </button>
-          <a className="sign" href={enter}>
+          <a className="sign" href={publicPage ? source : enter}>
             {publicPage ? t("Source", "Mã nguồn") : t("Sign in", "Đăng nhập")}
             <ArrowUpRight size={16} />
           </a>
@@ -74,7 +75,7 @@ function Foot() {
       <span>
         {t("Interactive preview · Sample data", "Xem thử · Dữ liệu mẫu")}
       </span>
-      <a href={guide}>
+      <a href={source}>
         GitHub <ArrowUpRight size={15} />
       </a>
     </footer>
@@ -163,7 +164,7 @@ function Landing() {
               <p>
                 {t(
                   "Raise the target and everyone with access keeps it. Check who enters or leaves before publishing.",
-                  "Tăng tỷ lệ vẫn giữ những người đã được bật. Xem ai được thêm vào hoặc rời nhóm trước khi áp dụng.",
+                  "Khi tăng tỷ lệ, người đã được cấp quyền vẫn giữ quyền truy cập. Xem ai được thêm vào hoặc rời nhóm trước khi áp dụng.",
                 )}
               </p>
             </article>

@@ -2,9 +2,9 @@
 
 A feature flag console with deterministic rollouts, cohort previews and an evaluation API.
 
-[Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/switchyard-flags/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
+[Explore Switchyard](https://anhvu1107.github.io/switchyard-flags/) · [Run locally](#run-locally) · [CI results](https://github.com/Anhvu1107/switchyard-flags/actions/workflows/check.yml) · [Business rules](src/domain.ts) · [API tests](test/api.test.ts)
 
-[![Public overview](docs/landing.png)](#run-locally)
+[![Interactive Switchyard overview](docs/landing.png)](https://anhvu1107.github.io/switchyard-flags/)
 
 ## Inside the workspace
 
@@ -14,7 +14,7 @@ A feature flag console with deterministic rollouts, cohort previews and an evalu
 
 Set smart-search to 75%. Compare the users entering and leaving, inspect guest-19, then publish and restore the old rule. Download the published rules as JSON.
 
-Select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
+When running locally, select the primary action on the overview to open the application, then create an account with an email and password to get your own private workspace. Save a change, sign out, restart the server and sign in again. The same SQLite file retains your changes.
 
 [Sign-in preview](docs/login.png) · [Workspace isolation tests](test/email.test.ts) · [Persistence check](test/restart.mjs)
 
