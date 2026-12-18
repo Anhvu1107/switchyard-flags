@@ -15,7 +15,7 @@ export function createApi(file = ":memory:") {
         return reply
           .code(400)
           .send({ message: "Supply a flag and a user key." });
-      const { version, state } = read();
+      const { version, state } = read(req);
       const flag = state.flags.find((f) => f.key === query.data.flag);
       if (!flag) return reply.code(404).send({ message: "Unknown flag" });
       return { version, ...evaluate(flag, query.data.user) };
